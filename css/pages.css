@@ -183,3 +183,11 @@ body.pg-politica .page-header,body.pg-politica .content{max-width:calc(820px + 2
 .page-head h1,.lp-hero h1{font-size:var(--step-display)}
 body.lp section>.wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
 body.pg-politica .page-header,body.pg-politica .content{margin-inline:auto}
+
+.autor-box{display:flex;gap:16px;align-items:center;margin-top:2rem;padding:clamp(16px,2vw,24px);border:1px solid rgba(11,37,69,.14);border-radius:12px}
+.autor-box img{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top}
+.autor-box strong{display:block;font-size:1.05rem}
+.autor-box span{display:block;font-size:var(--step-small);color:var(--ink-soft)}
+.autor-box .autor-links{margin-top:6px}
+.autor-box a{text-decoration:underline}
+.autor-box+.revisao{margin-top:1rem}
